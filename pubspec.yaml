@@ -3,9 +3,11 @@ description: >-
   Native 3D spatial audio engine (AVAudioEngine & AVAudioEnvironmentNode) for
   Flutter on iOS 14+ and macOS 14+ with HRTF rendering, automatic mono downmix,
   and head-tracking orientation parity.
-version: 0.1.0
+version: 0.1.1
 repository: https://github.com/samderlust/spatial_audio_flutter
 issue_tracker: https://github.com/samderlust/spatial_audio_flutter/issues
+funding:
+  - https://www.buymeacoffee.com/samderlust
 topics:
   - spatial-audio
   - audio

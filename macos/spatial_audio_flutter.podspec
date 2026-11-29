@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'spatial_audio_flutter'
-  s.version          = '0.1.0'
+  s.version          = '0.1.1'
   s.summary          = 'Native 3D spatial audio engine (AVAudioEngine & AVAudioEnvironmentNode) for Flutter.'
   s.description      = <<-DESC
 Native 3D spatial audio engine using Apple's AVAudioEngine and AVAudioEnvironmentNode

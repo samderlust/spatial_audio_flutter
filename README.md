@@ -4,7 +4,7 @@
 [![style: flutter_lints](https://img.shields.io/badge/style-flutter__lints-0175C2.svg)](https://pub.dev/packages/flutter_lints)
 [![platform: iOS | macOS](https://img.shields.io/badge/platform-iOS%20%7C%20macOS-lightgrey.svg)](https://pub.dev/packages/spatial_audio_flutter)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Buy Me A Coffee](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/samderlust)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://www.buymeacoffee.com/samderlust)
 
 Native 3D spatial audio engine for **iOS 14+ and macOS 14+** powered by Apple's `AVAudioEngine`, `AVAudioEnvironmentNode` (HRTF / Personalized Spatial Audio), and `AVAudioPlayerNode` with zero third-party native dependencies.
 

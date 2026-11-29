@@ -1,3 +1,7 @@
+## 0.1.1
+
+- Fixed Buy Me a Coffee badge URL in `README.md` using `shields.io` and added `funding` metadata in `pubspec.yaml`.
+
 ## 0.1.0
 
 - Initial release of `spatial_audio_flutter` for iOS 14+ and macOS 14+.
