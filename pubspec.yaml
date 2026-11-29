@@ -9,7 +9,7 @@ issue_tracker: https://github.com/samderlust/spatial_audio_flutter/issues
 topics:
   - spatial-audio
   - audio
-  - 3d-audio
+  - audio-3d
   - hrtf
   - avaudioengine
 
