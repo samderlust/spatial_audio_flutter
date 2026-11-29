@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  dart:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - run: flutter pub get
+      - run: dart format --output=none --set-exit-if-changed lib test example/lib
+      - run: dart analyze
+      - run: cd example && flutter pub get && dart analyze
+      - run: flutter test
+      - run: diff -u ios/spatial_audio_flutter/Sources/spatial_audio_flutter/SpatialAudioFlutterPlugin.swift macos/spatial_audio_flutter/Sources/spatial_audio_flutter/SpatialAudioFlutterPlugin.swift
+
+  macos-swift:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - run: flutter precache --macos
+      - name: Build macOS Swift package
+        run: |
+          FLUTTER_ROOT="$(cd "$(dirname "$(which flutter)")/.." && pwd)"
+          FLUTTER_MACOS_FW="$FLUTTER_ROOT/bin/cache/artifacts/engine/darwin-x64/FlutterMacOS.xcframework/macos-arm64_x86_64"
+          cd macos/spatial_audio_flutter
+          swift build -Xswiftc -F -Xswiftc "$FLUTTER_MACOS_FW"
